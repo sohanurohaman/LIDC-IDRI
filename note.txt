@@ -1,0 +1,2 @@
+in cmd 
+pip install flask torch pydicom matplotlib numpy
